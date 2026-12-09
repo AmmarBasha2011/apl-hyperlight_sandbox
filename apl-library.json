@@ -1,20 +1,20 @@
 {
-  "name": "hyperlight_sandbox",
-  "package": "hyperlight-sandbox",
-  "version": "1.0.0",
-  "title": "مكتبة hyperlight_sandbox — مكتبة hyperlight_sandbox للغة APL للغة APL",
-  "description": "مكتبة hyperlight_sandbox للغة APL. كلمات عربية للغة APL تلف حزمة hyperlight_sandbox.",
-  "entry": "hyperlight_sandbox_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hyperlight-sandbox"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hyperlight_sandbox"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hyperlight_sandbox"
+ "name": "hyperlight_sandbox",
+ "package": "hyperlight-sandbox",
+ "version": "1.0.0",
+ "title": "مكتبة hyperlight_sandbox للغة APL",
+ "description": "مكتبة hyperlight_sandbox للغة APL. كلمات عربية للغة APL تلف حزمة hyperlight_sandbox.",
+ "entry": "hyperlight_sandbox_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hyperlight-sandbox"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hyperlight_sandbox"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hyperlight_sandbox"
 }
